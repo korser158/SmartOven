@@ -91,12 +91,28 @@ The application can be opened and built as an Android project without the contro
 
 ## Screenshots
 
-Screenshots of the main dashboard, program list, program editor, and settings will be added here.
-
-![Oven dashboard](docs/screenshots/dashboard.png)
-![Cooking programs](docs/screenshots/programs.png)
-![Program editor](docs/screenshots/editor.png)
-![Device settings](docs/screenshots/settings.png)
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Dashboard</strong><br>
+      <img src="docs/screenshots/dashboard.png" width="280" alt="Dashboard">
+    </td>
+    <td align="center" width="50%">
+      <strong>Cooking Programs</strong><br>
+      <img src="docs/screenshots/programs.png" width="280" alt="Cooking Programs">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Program Editor</strong><br>
+      <img src="docs/screenshots/editor.png" width="280" alt="Program Editor">
+    </td>
+    <td align="center" width="50%">
+      <strong>Settings</strong><br>
+      <img src="docs/screenshots/settings.png" width="280" alt="Settings">
+    </td>
+  </tr>
+</table>
 
 ## Network and security note
 
